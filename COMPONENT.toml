@@ -10,3 +10,10 @@ description = "SigmaOS sigmaos-anntil component"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-antivirus"
+date = "2026-12-08"
+note = "Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-antivirus. Repo archived (reversible via unarchive)."
+
