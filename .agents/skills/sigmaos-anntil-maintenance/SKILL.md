@@ -1,6 +1,6 @@
 ---
 name: sigmaos-anntil-maintenance
-description: Maintain SigmaOS-anntil (sigmaos): SigmaOS sigmaos-anntil component
+description: "Maintain SigmaOS-anntil (sigmaos): SigmaOS sigmaos-anntil component"
 ---
 
 # SigmaOS-anntil Maintenance & Parity Skill
