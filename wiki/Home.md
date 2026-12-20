@@ -1,6 +1,6 @@
 # SigmaOS-anntil
 
-SigmaOS sigmaos-anntil component
+anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps.
 
 ## Overview
 
