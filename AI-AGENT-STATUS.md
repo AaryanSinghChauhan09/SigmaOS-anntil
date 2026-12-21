@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-anntil
 - **Description:** anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 1 shell script(s), ~77 LOC
 - **Language:** shell · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
