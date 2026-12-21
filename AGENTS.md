@@ -3,11 +3,10 @@
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+bash -n tools-sigmaos.sh
 ```
+
+Data/config-only component — no compile step; CI validates manifests and shell syntax.
 
 ## Rules
 
