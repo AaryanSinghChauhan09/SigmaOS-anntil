@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS sigmaos-anntil component
+- **Description:** anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `sigmaos-anntil` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
