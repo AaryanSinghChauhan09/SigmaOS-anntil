@@ -4,7 +4,7 @@ anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity an
 
 ## Overview
 
-`SigmaOS-anntil` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-anntil` — anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
