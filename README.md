@@ -14,7 +14,7 @@ Empty scaffold repo (metadata only, no implementation). Working alternative exis
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Verify declared maturity against test-suite evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
