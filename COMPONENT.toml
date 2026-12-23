@@ -2,6 +2,7 @@
 name = "SigmaOS-anntil"
 kind = "component"
 version = "0.1.0"
+language = "shell"
 license = "GPL-3.0-or-later"
 id = "sigmaos-anntil"
 description = "anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps"
