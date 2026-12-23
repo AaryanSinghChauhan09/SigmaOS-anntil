@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-anntil
 - **Description:** anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps
 - **Implementation:** 1 shell script(s), ~78 LOC
-- **Language:** shell · **Maturity:** Implemented
+- **Language:** shell · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: sync STATUS/CHANGELOG from repo state (2026-12-23)
+- **Last commit:** chore: normalize maturity status vocabulary; regen agent status (2026-12-23)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -25,8 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- **Declared maturity:** `Consolidated`
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
