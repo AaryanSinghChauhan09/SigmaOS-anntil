@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~78 LOC
 - **Language:** shell · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore: normalize maturity status vocabulary; regen agent status (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
